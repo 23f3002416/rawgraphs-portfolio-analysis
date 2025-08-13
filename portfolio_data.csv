@@ -1,0 +1,21 @@
+sector,asset,investment
+Finance,Wells Fargo,14169743
+Finance,JPMorgan Chase,11578671
+Finance,Bank of America,8943047
+Finance,Goldman Sachs,14062329
+Healthcare,Johnson & Johnson,12267971
+Healthcare,Pfizer,14839049
+Healthcare,UnitedHealth,6518083
+Healthcare,Merck,6306714
+Technology,Apple,13297494
+Technology,Microsoft,13525457
+Technology,Google,13718093
+Technology,Amazon,5550298
+Energy,Chevron,6375886
+Energy,ExxonMobil,11374636
+Energy,ConocoPhillips,8453359
+Energy,BP,8651456
+Consumer,Procter & Gamble,7664267
+Consumer,Coca-Cola,12019490
+Consumer,Nike,14484109
+Consumer,Home Depot,9164550
